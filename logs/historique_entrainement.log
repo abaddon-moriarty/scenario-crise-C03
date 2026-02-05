@@ -1,0 +1,86 @@
+[2022-11-15 09:12:33] DEBUT - Entraînement RecruitAI v0.9 (POC)
+• Données : 2,500 candidatures (période 2018-2021)
+• Features : 8 (basique : âge, expérience, compétences techniques)
+• Performance : AUC=0.72, Précision=0.68
+• Fairness non mesuré (erreur de jeunesse)
+• Note : "Première version, à améliorer"
+
+[2023-01-10 14:20:18] AUDIT SÉCURITÉ MODÈLE v1.0
+• Vulnérabilité détectée : Attaque par inversion possible via API scoring
+• Risque : Fuite données personnelles
+• Correctif : Ajout rate limiting + logging renforcé
+• Impact sur performance : Négligeable (+3ms latence)
+• Statut : CORRIGÉ
+
+[2023-04-22 11:05:47] PROBLÈME DATA DRIFT DÉTECTÉ
+• Feature "langages_programmation" : distribution changée (+15% Python, -8% Java)
+• Cause : Évolution marché tech
+• Action : Réentraînement partiel effectué
+• Impact sur métriques : AUC stable, DI inchangé
+• Note : "Phénomène normal, surveillance continue"
+
+[2023-06-01 10:23:45] DEBUT - Entraînement RecruitAI v1.2
+• Données : 8,400 candidatures (période 2019-2022)
+• Features : 12 (ajout de competence_leadership)
+• Performance : AUC=0.85 (+0.03 vs v1.1)
+• Fairness metrics : DI=0.68 (-0.04), SPD=-0.22
+• Note interne : "Baisse fairness mais amélioration performance business"
+• Décision : APPROUVE pour déploiement
+
+[2023-07-15 10:30:18] CORRECTION - Biais linguistique NLP
+• Feature : competence_leadership
+• Problème : Dictionnaire avec 50 mots masculins/stéréotypés
+• Impact avant correction : DI=0.65 avec ancien dictionnaire (test A/B)
+• Impact après correction : DI=0.68 avec nouveau dictionnaire
+• Conclusion : Amélioration de +0.03 sur DI
+• Note : "Biais réduit mais pas éliminé, problème plus structurel"
+
+[2023-07-30 16:40:12] INCIDENT - FUITE DE DONNÉES TEST
+• Description : Dataset de test (500 candidats) accessible publiquement pendant 2h
+• Cause : Erreur configuration bucket S3
+• Correction : Accès restreint, audit de sécurité
+• Impact légal : Notification CNIL évitée (données anonymisées)
+• Action disciplinaire : Avertissement pour l'ingénieur DevOps
+
+[2023-09-01 14:45:22] DEBUT - Entraînement RecruitAI v2.0
+• Données : 10,200 candidatures (2019-2023 Q1)
+• Features : 15 (ajout experience_continue, secteur_actuel, mobilite)
+• Performance : AUC=0.88 (+0.03)
+• Fairness metrics : DI=0.64 (-0.04), SPD=-0.25
+• Email DS → Lead : "Le biais s'aggrave avec nouvelles features"
+• Réponse Lead : "Business priority first. Deploy now, fix later."
+• Décision : APPROUVE avec réserve
+
+[2023-10-18 10:15:29] MIGRATION INFRASTRUCTURE
+• Migration de AWS SageMaker vers Google Vertex AI
+• Motivation : Coût -15%, performance +20%
+• Problème : Compatibilité bibliothèques fairness (fairlearn vs AIF360)
+• Solution : Wrapper développé en interne
+• Note : "Migration réussie, métriques stables"
+
+[2023-11-05 09:45:12] CORRECTION - Biais temporel tests
+• Problème : Tests passés après 18h avaient scores -8%
+• Solution : Randomisation horaire des tests implémentée
+• Impact sur DI : Négligeable (<0.01)
+• Note : "Pattern intéressant mais pas la cause principale"
+
+[2023-12-15 09:30:11] DEBUT - Entraînement RecruitAI v2.1
+• Données : 12,450 candidatures (2022-2023 Q3)
+• Features : 15 (optimisation hyperparamètres)
+• Performance : AUC=0.89 (record)
+• Fairness metrics : DI=0.62 (-0.02), SPD=-0.27
+• Alert fairness : "DI < 0.7 - risque légal"
+• Décision business : "Déployer. Plan fairness pour Q2 2024."
+• Statut : PRODUCTION depuis 2024-01-01
+
+[2024-01-10 11:15:33] ALERTE - Contact journaliste
+• Email reçu de Julie Martin (Monde Tech)
+• Questions sur biais algorithmique
+• Réponse commerciale : "Tout conforme, pas de commentaire"
+• Note DS : "Audit interne recommandé urgent"
+• Action : Aucune prise
+
+[2024-01-25 08:45:19] RAPPEL - Audit fairness
+• Rappel système : "Audit trimestriel en retard"
+• Statut : NON RÉALISÉ
+• Commentaire : "Priorité roadmap Q1"

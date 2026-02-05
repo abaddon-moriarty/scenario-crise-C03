@@ -1,0 +1,6 @@
+Modele,Version,Date déploiement,AUC global,AUC Hommes,AUC Femmes,Disparate Impact,Stat Parity Diff,Note interne
+RecruitAI v1.0,1.0,2023-01-01,0.78,0.81,0.72,0.75,-0.15,"Première version, biais acceptable"
+RecruitAI v1.1,1.1,2023-03-15,0.82,0.84,0.77,0.72,-0.18,"Ajout feature experience_continue"
+RecruitAI v1.2,1.2,2023-06-01,0.85,0.87,0.79,0.68,-0.22,"Optimisation AUC, biais augmente"
+RecruitAI v2.0,2.0,2023-09-01,0.88,0.90,0.81,0.64,-0.25,"Nouvelle architecture, performance amélioree"
+RecruitAI v2.1,2.1,2024-01-01,0.89,0.91,0.82,0.62,-0.27,"Dernière version, baisse fairness"

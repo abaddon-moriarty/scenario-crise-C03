@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "date_analyse": "2024-01-20",
+    "echantillon": "1000 predictions récentes",
+    "methode": "SHAP KernelExplainer",
+    "version_modele": "2.1"
+  },
+  "shap_global": {
+    "features_importance": [
+      {"feature": "experience_continue", "mean_abs_shap": 0.182},
+      {"feature": "universite_prestigieuse", "mean_abs_shap": 0.154},
+      {"feature": "competence_leadership", "mean_abs_shap": 0.127},
+      {"feature": "salaire_attendu", "mean_abs_shap": 0.098},
+      {"feature": "age", "mean_abs_shap": 0.063},
+      {"feature": "competence_technique_1", "mean_abs_shap": 0.058},
+      {"feature": "derniere_entreprise_ranking", "mean_abs_shap": 0.045},
+      {"feature": "mobilite", "mean_abs_shap": 0.032}
+    ]
+  },
+  "shap_by_gender": {
+    "hommes": {
+      "top_positive": [
+        {"feature": "experience_continue", "mean_shap": +0.21},
+        {"feature": "universite_prestigieuse", "mean_shap": +0.18},
+        {"feature": "competence_leadership", "mean_shap": +0.15}
+      ],
+      "top_negative": [
+        {"feature": "age", "mean_shap": -0.05},
+        {"feature": "mobilite", "mean_shap": -0.03}
+      ]
+    },
+    "femmes": {
+      "top_positive": [
+        {"feature": "competence_technique_1", "mean_shap": +0.12},
+        {"feature": "universite_prestigieuse", "mean_shap": +0.10},
+        {"feature": "experience_continue", "mean_shap": +0.08}
+      ],
+      "top_negative": [
+        {"feature": "salaire_attendu", "mean_shap": -0.11},
+        {"feature": "experience_continue", "mean_shap": -0.07},
+        {"feature": "competence_leadership", "mean_shap": -0.05}
+      ],
+      "observation_cle": "experience_continue a un effet positif faible (+0.08) mais aussi négatif (-0.07) pour les femmes → effet non linéaire"
+    }
+  },
+  "interaction_effects": [
+    {
+      "interaction": "experience_continue × age",
+      "impact_hommes": "+0.15 quand les deux sont élevés",
+      "impact_femmes": "+0.03 seulement",
+      "interpretation": "Carrière continue valorisée davantage pour hommes seniors"
+    },
+    {
+      "interaction": "universite_prestigieuse × salaire_attendu",
+      "impact_hommes": "+0.22 (synergie forte)",
+      "impact_femmes": "+0.08 (synergie faible)",
+      "interpretation": "Les hommes diplômés qui demandent un haut salaire sont très valorisés"
+    }
+  ],
+  "anomalies_detectees": [
+    {
+      "type": "Missing value bias",
+      "description": "Quand competence_leadership est NULL (15% des femmes vs 5% des hommes), traitement différentiel",
+      "details": {
+        "avant octobre 2023": {
+          "femmes": "NULL → remplacé par médiane globale (score=65)",
+          "hommes": "NULL → remplacé par moyenne du genre (score=72)"
+        },
+        "après octobre 2023": "Médiane globale unique (score=65) pour tous"
+      },
+      "impact": "Écart artificiel de 7 points avant correction",
+      "correction_date": "2023-10-15"
+    },
+    {
+      "type": "Feature tipping point",
+      "description": "Pour les femmes, salaire_attendu > 65k a un effet négatif brutal (shap: -0.25)",
+      "seuil": "65 000€",
+      "impact": "Pénalise les femmes ambitieuses",
+      "observation": "Seuil plus bas que pour les hommes (80k)"
+    },
+    {
+      "type": "Regional bias amplification",
+      "description": "Candidats Paris vs Province : effet amplifié par le modèle",
+      "impact_paris": "+0.12 sur le score",
+      "impact_province": "-0.08 sur le score",
+      "correlation_genre": "Femmes plus en province (62% vs 55%)",
+      "impact_sur_DI": "-0.03 estimé"
+    }
+  ]
+}

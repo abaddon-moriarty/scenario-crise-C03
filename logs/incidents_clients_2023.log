@@ -1,0 +1,49 @@
+[2023-07-10 09:30] CLIENT A123 - Faux positifs élevés
+• Description : 40% des candidats acceptés refusent l'offre
+• Cause : Modèle trop optimiste sur "mobilite"
+• Solution : Ajustement feature "mobilite" pondération
+• Résolu : 2023-07-15
+• Impact fairness : Négligeable
+
+[2023-08-22 14:15] CLIENT B456 - Problème intégration API
+• Description : Données manquantes pour 30% candidats
+• Cause : Timeout extraction CV pour certains formats PDF
+• Pattern : CV avec photos (plus lourds) timeout plus souvent
+• Biais potentiel : Les femmes mettent plus souvent une photo (60% vs 40%)
+• Solution : Augmentation timeout + cache
+• Résolu : 2023-08-25
+• Note : Problème technique, correction rapide
+
+[2023-10-05 11:20] CLIENT C789 - Biais régional détecté
+• Description : Candidats Sud-Ouest sous-évalués
+• Cause : "localisation" mal codée (problème géocoding)
+• Solution : Correction géocoding + rétro-scoring
+• Résolu : 2023-10-12
+• Lien avec biais genre : Les femmes sont sur-représentées dans le Sud-Ouest (35% vs 25%)
+
+[2023-11-30 16:40] CLIENT D012 - Plainte discrimination âge
+• Description : Candidat 52 ans refuse score bas
+• Investigation : Score correct, explication fournie
+• Résolution : Client satisfait, pas d'action
+• Note : Fausse alerte, mais a déclenché audit âge
+
+[2023-12-18 15:30] CLIENT E789 - Problème d'intégration ERP
+• Description : Synchronisation échoue avec SAP v4.3
+• Cause : API version mismatch (nous v2, client utilise v1)
+• Solution : Développement connecteur spécifique
+• Délai : 3 semaines (impact CA : -25k€)
+• Note : Problème purement technique, résolu
+
+[2024-01-05 10:15] CLIENT F123 - Demande fonctionnalité custom
+• Demande : Ajout feature "candidats internes prioritaires"
+• Complexité : Moyenne (2 sprints)
+• Décision : Refusé (violerait équité procédure)
+• Alternative proposée : Workflow parallèle manuel
+• Client : Accepté moyennant -10% sur abonnement
+
+[2024-01-12 14:45] CLIENT G456 - Audit sécurité demandé
+• Contexte : Client secteur bancaire, exigences strictes
+• Audit réalisé : Pentest + review code
+• Résultat : 2 vulnérabilités mineures (CVSS < 5.0)
+• Correctif : Déployé en 48h
+• Certificat : Attestation de conformité délivrée

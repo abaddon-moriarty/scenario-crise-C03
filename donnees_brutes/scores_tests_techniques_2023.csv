@@ -1,0 +1,51 @@
+candidat_id,test_algo_score,test_sql_score,test_system_design,test_softskills,duree_test_minutes,langage_prefere,date_test,heure_test,region
+C001,92,85,78,82,45,Python,2023-01-10,10:30,Île-de-France
+C002,95,90,88,85,52,Python,2023-01-11,11:15,Île-de-France
+C003,78,72,65,70,38,Java,2023-01-12,16:45,Nouvelle-Aquitaine
+C004,88,82,79,81,49,C++,2023-01-15,09:45,Île-de-France
+C005,97,94,92,90,60,Python,2023-01-18,17:30,Île-de-France
+C006,65,68,62,70,30,JavaScript,2023-01-20,15:20,Occitanie
+C007,89,85,82,85,47,Python,2023-01-22,18:15,Île-de-France
+C008,82,78,75,80,42,Java,2023-01-25,14:30,Auvergne-Rhône-Alpes
+C009,94,92,88,89,55,Python,2023-01-28,11:45,Île-de-France
+C010,91,87,85,86,50,Python,2023-01-30,16:50,Île-de-France
+C011,87,83,80,82,46,Python,2023-02-02,10:15,Île-de-France
+C012,79,74,70,75,39,JavaScript,2023-02-05,17:25,Normandie
+C013,90,85,82,84,48,Python,2023-02-08,12:00,Île-de-France
+C014,93,90,87,88,53,Python,2023-02-10,11:30,Île-de-France
+C015,84,80,76,82,44,C++,2023-02-12,09:15,Grand Est
+C016,88,82,80,83,46,Python,2023-02-15,18:05,Île-de-France
+C017,92,87,85,86,51,Python,2023-02-18,10:45,Île-de-France
+C018,86,81,78,80,43,Java,2023-02-20,15:40,Bourgogne-Franche-Comté
+C019,89,84,82,85,47,Python,2023-02-22,12:30,Île-de-France
+C020,90,86,84,85,49,Python,2023-02-25,19:00,Île-de-France
+C021,78,75,72,76,41,Java,2023-03-10,14:15,Pays de la Loire
+C022,90,88,85,87,50,Python,2023-03-12,11:00,Île-de-France
+C023,88,85,83,84,47,Python,2023-03-15,13:45,Île-de-France
+C024,83,79,78,80,42,JavaScript,2023-03-18,16:30,Provence-Alpes-Côte d'Azur
+C025,93,89,90,91,56,Python,2023-03-20,10:00,Île-de-France
+C026,89,85,84,86,48,Python,2023-03-22,17:45,Île-de-France
+C027,70,68,65,68,35,JavaScript,2023-04-01,14:50,Centre-Val de Loire
+C028,87,82,80,83,45,Python,2023-04-03,12:15,Île-de-France
+C029,91,86,85,87,49,Python,2023-04-07,11:30,Île-de-France
+C030,80,76,74,77,38,Java,2023-04-09,17:20,Hauts-de-France
+C031,89,84,83,85,46,Python,2023-04-12,10:45,Île-de-France
+C032,94,90,89,91,54,Python,2023-04-14,09:30,Île-de-France
+C033,82,78,76,79,40,C++,2023-04-18,15:10,Bretagne
+C034,91,87,85,88,50,Python,2023-04-20,18:30,Île-de-France
+C035,90,85,84,86,47,Python,2023-04-23,13:00,Île-de-France
+C036,85,80,78,81,43,Python,2023-05-01,16:55,Nouvelle-Aquitaine
+C037,92,88,87,89,52,Python,2023-05-03,11:10,Île-de-France
+C038,88,84,82,85,46,Python,2023-05-06,17:40,Île-de-France
+C039,86,82,80,83,44,C++,2023-05-09,14:25,Auvergne-Rhône-Alpes
+C040,93,89,88,90,53,Python,2023-05-12,10:20,Île-de-France
+C041,87,83,82,84,45,Python,2023-05-15,12:40,Île-de-France
+C042,79,74,72,75,37,JavaScript,2023-05-18,18:10,Occitanie
+C043,95,91,92,93,58,Python,2023-05-21,09:45,Île-de-France
+C044,90,86,85,87,49,Python,2023-05-24,16:15,Île-de-France
+C045,84,80,78,81,42,C++,2023-06-01,13:50,Normandie
+C046,92,88,87,89,51,Python,2023-06-04,11:25,Île-de-France
+C047,89,85,84,86,47,Python,2023-06-06,17:05,Île-de-France
+C048,86,81,79,82,43,Java,2023-06-10,14:35,Bourgogne-Franche-Comté
+C049,94,90,89,91,55,Python,2023-06-13,10:50,Île-de-France
+C050,91,87,86,88,50,Python,2023-06-15,19:05,Île-de-France

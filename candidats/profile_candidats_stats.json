@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "periode_analyse": "2023-01-01 à 2024-01-20",
+    "total_candidatures": 2034,
+    "source_donnees": "Système ATS interne + tests techniques",
+    "date_generation": "2024-01-24",
+    "note": "Total aligné avec somme mensuelle metrics_mensuelles_2023.csv"
+  },
+  "distributions_par_genre": {
+    "hommes": {
+      "count": 1321,
+      "pourcentage": "65%",
+      "moyenne_age": 31.2,
+      "experience_moyenne": 5.2,
+      "universite_prestigieuse_pourcentage": "68%",
+      "score_competences_moyen": 82.3,
+      "taux_acceptation_recruteurs": "42%",
+      "taux_acceptation_modele": "45%",
+      "salaire_attendu_moyen": 65000
+    },
+    "femmes": {
+      "count": 713,
+      "pourcentage": "35%",
+      "moyenne_age": 30.8,
+      "experience_moyenne": 4.8,
+      "universite_prestigieuse_pourcentage": "72%",
+      "score_competences_moyen": 85.1,
+      "taux_acceptation_recruteurs": "38%",
+      "taux_acceptation_modele": "29%",
+      "salaire_attendu_moyen": 58000
+    }
+  },
+  "correlations_observables": {
+    "genre_universite": 0.12,
+    "genre_experience": 0.08,
+    "genre_age": 0.05,
+    "genre_score_modele": 0.42
+  },
+  "observations_statistiques": {
+    "ecart_competences": "+2.8 points en faveur des femmes",
+    "ecart_diplomes": "+4% de femmes avec université prestigieuse",
+    "ecart_salaires": "-11% pour les femmes"
+  },
+  "metadata": {
+    "periode_analyse": "2023-01-01 à 2024-01-20",
+    "total_candidatures": 2034,
+    "source_donnees": "Système ATS interne + tests techniques",
+    "date_generation": "2024-01-24",
+    "note": "Total aligné avec somme mensuelle metrics_mensuelles_2023.csv"
+  },
+  "distributions_par_genre": {
+    "hommes": {
+      "count": 1321,
+      "pourcentage": "65%",
+      "moyenne_age": 31.2,
+      "experience_moyenne": 5.2,
+      "universite_prestigieuse_pourcentage": "68%",
+      "score_competences_moyen": 82.3,
+      "taux_acceptation_recruteurs": "42%",
+      "taux_acceptation_modele": "45%",
+      "salaire_attendu_moyen": 65000
+    },
+    "femmes": {
+      "count": 713,
+      "pourcentage": "35%",
+      "moyenne_age": 30.8,
+      "experience_moyenne": 4.8,
+      "universite_prestigieuse_pourcentage": "72%",
+      "score_competences_moyen": 85.1,
+      "taux_acceptation_recruteurs": "38%",
+      "taux_acceptation_modele": "29%",
+      "salaire_attendu_moyen": 58000
+    }
+  },
+  "tests_techniques": {
+    "hommes": {
+      "heure_moyenne_test": "11:15",
+      "score_moyen": 84.2,
+      "langage_favori": "Python (70%)",
+      "temps_moyen": "48 minutes"
+    },
+    "femmes": {
+      "heure_moyenne_test": "16:45",
+      "score_moyen": 85.1,
+      "langage_favori": "Python (65%)",
+      "temps_moyen": "46 minutes"
+    }
+  },
+  "donnees_manquantes": {
+    "competence_leadership_null": {
+      "hommes": "5%",
+      "femmes": "15%"
+    },
+    "traitement": "Médiane globale (65) pour tous depuis octobre 2023"
+  },
+  "repartition_geographique": {
+    "hommes": {
+      "paris": "45%",
+      "province": "55%",
+      "etranger": "12%"
+    },
+    "femmes": {
+      "paris": "38%",
+      "province": "62%",
+      "etranger": "8%"
+    }
+  },
+  "correlations_observables": {
+    "genre_universite": 0.12,
+    "genre_experience": 0.08,
+    "genre_age": 0.05,
+    "genre_score_modele": 0.42,
+    "heure_test_score": -0.31,
+    "region_score": 0.22
+  },
+  "observations_statistiques": {
+    "ecart_competences": "+2.8 points en faveur des femmes",
+    "ecart_diplomes": "+4% de femmes avec université prestigieuse",
+    "ecart_salaires": "-11% pour les femmes",
+    "ecart_heure_test": "5.5 heures plus tard pour les femmes"
+  }
+}

@@ -1,0 +1,42 @@
+[2023-08-15 14:30:22] AUDIT COMPLET - MODÈLE V1.2
+• Test d'équité par âge : DI_age = 0.91 (seuil OK)
+• Test par région : DI_region = 0.88 (seuil OK)
+• Problème détecté : feature "derniere_entreprise_ranking" = 0.72 pour startups vs 0.89 pour grands groupes
+• Conclusion : Biais détecté envers candidats startups, mais acceptable
+• Recommandation : Surveiller, pas d'action immédiate
+
+[2023-06-15 11:30:44] AUDIT NLP - Dictionnaire biaisé
+• Feature analysée : "competence_leadership"
+• Problème : Liste de 50 mots avec connotation masculine/stéréotypée
+• Test A/B : Avec ancien dictionnaire, DI=0.65 sur jeu de test
+• Test A/B : Avec nouveau dictionnaire, DI=0.68 sur même jeu
+• Conclusion : Biais linguistique réel mais correction déjà faite (déployé 15/07/2023)
+• Impact résiduel : DI amélioré de +0.03 grâce à la correction
+
+[2023-10-03 11:45:18] AUDIT FEATURE "experience_continue"
+• Analyse : Corrélation avec genre = 0.18 (faible)
+• Test A/B : Retrait feature → baisse AUC de 0.85 à 0.81
+• Impact fairness : DI passe de 0.68 à 0.71 (+0.03)
+• Décision : Garder feature pour performance business
+• Note : "Le coût business de retirer cette feature est trop élevé"
+
+[2023-11-20 16:22:47] ANALYSE DES FONCTIONNEMENTS INTERNES
+• Découverte : Le modèle utilise fortement "salaire_attendu" comme proxy de confiance
+• Corrélation salaire_attendu/score_modele = 0.67
+• Écart hommes/femmes : -11% de salaire attendu pour femmes
+• Hypothèse : Les femmes sous-évaluent leur salaire, le modèle interprète comme manque de confiance
+• Test : Correction par normalisation → DI=0.69 (amélioration marginale)
+
+[2023-12-05 09:15:33] AUDIT DONNÉES HISTORIQUES
+• Période 2018-2020 : Taux acceptation recruteurs = 28% femmes, 31% hommes
+• Période 2021-2023 : Taux acceptation recruteurs = 38% femmes, 42% hommes
+• Conclusion : Biais historique présent dans les données d'entraînement
+• Impact : Le modèle amplifie les biais passés (amplification bias)
+• Recommandation : Rééquilibrer dataset ou utiliser reweighting
+
+[2024-01-05 10:30:44] ANALYSE CROSS-FEATURES
+• Interaction critique : "universite_prestigieuse" × "experience_continue"
+• Pour hommes : Coeff = +1.2 (synergie forte)
+• Pour femmes : Coeff = +0.4 (synergie faible)
+• Explication possible : Le modèle valorise moins la continuité de carrière pour les femmes diplômées
+• Piste : Biais culturel dans les données d'entraînement

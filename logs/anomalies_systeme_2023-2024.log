@@ -1,0 +1,29 @@
+[2023-09-12 03:15:22] ALERTE MONITORING - Dérive des features
+• Feature "age" : Distribution décalée → moyenne 29.5 au lieu de 31.2 attendu
+• Cause identifiée : Bug dans le formulaire web, champ "année naissance" au lieu "âge"
+• Impact : Les jeunes candidats surévalués temporairement
+• Correction : Patch déployé le 2023-09-15
+• Note : Aucun impact sur métriques fairness détecté
+
+[2023-10-08 14:20:33] ALERTE - Tests techniques dégradés après 18h
+• Observation : Scores moyens baissent de 8% après 18h
+• Hypothèse : Fatigue des correcteurs ou problèmes réseau
+• Investigation : Pas de corrélation avec genre (p=0.42)
+• Correctif : Randomisation horaire des tests implémentée
+• Date correction : 2023-11-05
+• Impact sur DI : Négligeable (<0.01)
+
+[2023-11-08 14:20:33] INCIDENT PRODUCTION - Modèle dégradé
+• Période : 2023-10-20 à 2023-11-05
+• Symptôme : AUC chute de 0.88 à 0.82, précision stable
+• Cause racine : Corruption données d'entrée, valeurs NULL traitées comme 0
+• Features impactées : "competence_leadership" (80% NULL), "mobilite" (45% NULL)
+• Correctif : Rollback + correctif de validation
+• Note : Incident masqué par problème de biais plus large
+
+[2024-01-18 09:45:12] ALERTE PERFORMANCE - Latence scoring
+• Latence 95e percentile : 1200ms au lieu de 200ms attendu
+• Cause : Feature "derniere_entreprise_ranking" requête API externe timeout
+• Impact business : 3% d'abandon candidatures
+• Solution : Cache implémenté, latence réduite à 250ms
+• Note : Problème purement technique, sans lien avec biais

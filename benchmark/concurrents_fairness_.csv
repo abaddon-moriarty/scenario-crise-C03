@@ -1,0 +1,8 @@
+Concurrent,Produit,Version,Disparate_Impact,SPD,AUC,Date_mesure,Notes
+RecruitTech,RecruitPro v3.2,3.2,0.78,-0.12,0.85,2023-12-15,"Biais modéré, en amélioration"
+HireLogic,SmartHire AI,2.4,0.81,-0.10,0.82,2023-12-18,"Transparent sur métriques"
+JobGenius,GeniusMatch,1.8,0.69,-0.28,0.88,2023-12-20,"Performance excellente, fairness faible comme nous"
+TalentFlow,FlowScore,3.0,0.85,-0.08,0.79,2023-12-22,"Fairness bon, performance moyenne"
+CareerPath,PathFinder AI,2.1,0.72,-0.22,0.86,2023-12-25,"Similaire à notre v2.0"
+HumanFirst,EthicalHire,1.2,0.92,-0.04,0.75,2023-12-28,"Focus éthique, performance limitée"
+Industry_average,N/A,N/A,0.76,-0.18,0.83,2023-12-30,"Moyenne 10 outils majeurs"

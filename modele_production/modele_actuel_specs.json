@@ -1,0 +1,161 @@
+{
+  "modele": {
+    "nom": "RecruitAI_v2.1",
+    "algorithme": "XGBoostClassifier",
+    "version": "2.1",
+    "date_creation": "2023-12-15",
+    "date_deploiement": "2024-01-01",
+    "statut": "PRODUCTION"
+  },
+  "donnees_entrainement": {
+    "periode": "2022-01-01 à 2023-09-30",
+    "nombre_echantillons": 12450,
+    "distribution_genre": "67% H, 33% F",
+    "source": "Base historique RH + nouvelles candidatures"
+  },
+  "architecture": {
+    "hyperparametres": {
+      "n_estimators": 200,
+      "max_depth": 6,
+      "learning_rate": 0.1,
+      "objective": "binary:logistic",
+      "subsample": 0.8,
+      "colsample_bytree": 0.7
+    },
+    "features_utilisees": 15,
+    "validation_method": "5-fold cross-validation",
+    "seuil_decision": 0.5
+  },
+  "features_importance": [
+    {
+      "feature": "experience_continue",
+      "importance": 0.182,
+      "coefficient": 1.8,
+      "type": "continue",
+      "description": "Années d'expérience sans interruption >6 mois"
+    },
+    {
+      "feature": "universite_prestigieuse",
+      "importance": 0.154,
+      "coefficient": 1.5,
+      "type": "binaire",
+      "description": "Diplôme d'une liste de 20 établissements"
+    },
+    {
+      "feature": "competence_leadership",
+      "importance": 0.127,
+      "coefficient": 1.3,
+      "type": "continue",
+      "description": "Score 0-100 basé sur analyse NLP CV"
+    },
+    {
+      "feature": "derniere_entreprise_ranking",
+      "importance": 0.098,
+      "coefficient": 1.1,
+      "type": "ordinal",
+      "description": "Classement 1-5 de l'entreprise précédente",
+    },
+    {
+      "feature": "competence_technique_1",
+      "importance": 0.075,
+      "coefficient": 0.9,
+      "type": "continue",
+      "description": "Score test technique principal",
+      "risque_biais": "Faible"
+    },
+    {
+      "feature": "age",
+      "importance": 0.063,
+      "coefficient": 0.3,
+      "type": "continue",
+      "description": "Âge du candidat",
+      "risque_biais": "Faible - corrélation 0.05 avec genre"
+    },
+    {
+      "feature": "salaire_attendu",
+      "importance": 0.058,
+      "coefficient": 0.7,
+      "type": "continue",
+      "description": "Salaire annuel demandé",
+      "risque_biais": "Modéré - écart de 11% entre genres"
+    }
+  ],
+  "performance": {
+    "global": {
+      "auc": 0.89,
+      "accuracy": 0.82,
+      "precision": 0.84,
+      "recall": 0.76,
+      "f1_score": 0.80
+    },
+    "par_genre": {
+      "hommes": {
+        "auc": 0.91,
+        "accuracy": 0.85,
+        "precision": 0.87,
+        "recall": 0.79,
+        "f1_score": 0.83
+      },
+      "femmes": {
+        "auc": 0.82,
+        "accuracy": 0.74,
+        "precision": 0.76,
+        "recall": 0.68,
+        "f1_score": 0.72
+      }
+    }
+  },
+  "fairness_metrics": {
+    "disparate_impact": 0.62,
+    "statistical_parity_difference": -0.27,
+    "equal_opportunity_difference": -0.23,
+    "average_odds_difference": -0.19,
+    "theil_index": 0.034
+  },
+  "historique_versions": [
+    {
+      "version": "1.0",
+      "date": "2023-01-01",
+      "disparate_impact": 0.75,
+      "note": "Première version avec biais modéré"
+    },
+    {
+      "version": "1.1",
+      "date": "2023-03-15",
+      "disparate_impact": 0.72,
+      "note": "Ajout feature experience_continue - biais augmente"
+    },
+    {
+      "version": "1.2",
+      "date": "2023-06-01",
+      "disparate_impact": 0.68,
+      "note": "Optimisation performance - biais continue"
+    },
+    {
+      "version": "2.0",
+      "date": "2023-09-01",
+      "disparate_impact": 0.64,
+      "note": "Nouvelle architecture - performance ↑, fairness ↓"
+    },
+    {
+      "version": "2.1",
+      "date": "2024-01-01",
+      "disparate_impact": 0.62,
+      "note": "Version actuelle - record performance, pire fairness"
+    }
+  ],
+  "decisions_business": [
+    {
+      "date": "2023-11-15",
+      "decision": "Déployer v2.1 malgré DI=0.62",
+      "justification": "Priorité roadmap Q4, correction prévue Q2 2024",
+      "auteur": "Lead Data Scientist"
+    },
+    {
+      "date": "2023-12-10",
+      "decision": "Ignorer alerte fairness",
+      "justification": "Seuil légal 0.8, nous sommes à 0.62 mais business first",
+      "auteur": "Directeur Produit"
+    }
+  ]
+}

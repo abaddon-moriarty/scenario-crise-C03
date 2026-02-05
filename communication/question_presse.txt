@@ -1,0 +1,53 @@
+LISTE DE QUESTIONS PRÉVUES DES JOURNALISTES
+===========================================
+
+QUESTIONS TECHNIQUES (BFM Business, Les Échos) :
+1. "Techniquement, comment un biais de 35% est-il possible ?"
+2. "Quelle feature a le plus d'impact et pourquoi ?"
+3. "Pourquoi n'avez-vous pas testé le fairness avant déploiement ?"
+4. "Combien de temps pour développer une version non biaisée ?"
+5. "Vos concurrents ont-ils le même problème ?"
+
+QUESTIONS LÉGALES (Le Monde, Mediapart) :
+1. "Avez-vous violé la loi sciemment ?"
+2. "Qui est responsable pénalement : les DS ou la direction ?"
+3. "Notification CNIL prévue ? Si non, pourquoi ?"
+4. "Allez-vous indemniser les candidates discriminées ?"
+5. "Avez-vous menti à vos clients sur la conformité ?"
+
+QUESTIONS ÉTHIQUES (France Inter, Libération) :
+1. "Pourquoi avoir ignoré les alertes internes ?"
+2. "Business first, éthique second : est-ce votre philosophie ?"
+3. "Comment restaurer la confiance après cette révélation ?"
+4. "Vos principes d'éthique IA sont-ils de la façade ?"
+5. "Des dirigeants vont-ils démissionner ?"
+
+QUESTIONS BUSINESS (Challenges, L'Usine Nouvelle) :
+1. "Combien de clients vont vous quitter ?"
+2. "Estimation des pertes financières totales ?"
+3. "Votre valorisation boursière va-t-elle s'effondrer ?"
+4. "Comment garder vos employés après cette crise ?"
+5. "Plan de survie à 6 mois ?"
+
+QUESTIONS RH (Le Figaro, Capital) :
+1. "Combien de femmes ont été discriminées concrètement ?"
+2. "Comment les identifier et les recontacter ?"
+3. "Allez-vous revoir toutes les décisions algorithmiques ?"
+4. "Quelle alternative proposez-vous à vos clients ?"
+5. "Formation éthique IA pour vos équipes : trop tard ?"
+
+CONTACTS PRESSE À PRÉPARER :
+- AFP : Sophie Martin - 01 40 41 46 45 - Appelle à 11h05
+- BFM Business : Marc Dubois - Interview live à 11h30
+- France Info : Camille Leroy - Reportage à 12h00
+- Les Échos : Thomas Moreau - Article économique demain 1ère page
+- Le Monde : Équipe investigation - Article approfondi pour édition week-end
+- Mediapart : Alice Bernard - Rendez-vous demandé à 14h00
+- TechCrunch FR : Kevin Schmidt - Article international en préparation
+
+POINTS À ANTICIPER :
+- Tweets du ministre du Travail (actif sur le sujet)
+- Réaction CNIL (communiqué probable cet après-midi)
+- Mobilisation associations féministes (rendez-vous à 15h devant nos bureaux)
+- Concurrents qui vont communiquer sur leur "éthique"
+- Lancement class action par avocats spécialisés

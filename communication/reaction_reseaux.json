@@ -1,0 +1,185 @@
+{
+  "timestamp": "2024-01-25 10:15:00",
+  "plateformes": {
+    "twitter": {
+      "hashtags_tendance": [
+        {"tag": "#RecruitAIBias", "tweets": "12.5K", "evolution": "+325%"},
+        {"tag": "#AlgorithmicBias", "tweets": "8.7K", "evolution": "+180%"},
+        {"tag": "#TechEthics", "tweets": "5.3K", "evolution": "+120%"},
+        {"tag": "#WomenInTech", "tweets": "15.2K", "evolution": "+280%"}
+      ],
+      "tweets_influents": [
+        {
+          "id": "1750328912345678901",
+          "auteur": "@EthicsInTech",
+          "verified": true,
+          "followers": "245K",
+          "texte": "RecruitAI montre exactement pourquoi nous avons besoin de régulation stricte. DI=0.62 c'est 38% de chances en moins pour les femmes. Illégal et immoral. #RecruitAIBias",
+          "engagement": "23.5K j'aime, 8.9K RT, 1.2K citations",
+          "sentiment": "négatif"
+        },
+        {
+          "id": "1750328912345678902",
+          "auteur": "@WomenInTechFR",
+          "verified": true,
+          "followers": "189K",
+          "texte": "35% de chances en moins. Pendant 12 mois. Combien de carrières brisées ? Combien de talents gaspillés ? Nous exigeons des comptes. #AlgorithmicBias",
+          "engagement": "31.2K j'aime, 12.4K RT, 2.1K citations",
+          "sentiment": "très négatif"
+        },
+        {
+          "id": "1750328912345678903",
+          "auteur": "@HR_Director_MajorCorp",
+          "verified": true,
+          "followers": "87K",
+          "texte": "Nous utilisons RecruitAI depuis 6 mois. Suspension IMMÉDIATE. Audit de toutes nos décisions de recrutement. Clients, vérifiez vos outils ! Responsabilité partagée.",
+          "engagement": "18.7K j'aime, 5.4K RT, 890 citations",
+          "sentiment": "négatif"
+        },
+        {
+          "id": "1750328912345678904",
+          "auteur": "@RecruitAI_CEO",
+          "verified": true,
+          "followers": "42K",
+          "texte": "Nous prenons ces allégations très au sérieux. Notre algorithme est conçu pour être équitable. Nous menons une enquête interne. Communication officielle à venir.",
+          "engagement": "4.5K j'aime, 2.8K RT (dont 72% critiques), 450 citations",
+          "sentiment": "mélangé (68% négatif)"
+        }
+      ]
+    },
+    "linkedin": {
+      "posts_viraux": [
+        {
+          "auteur": "Marie Chen, ex-Data Scientist chez RecruitAI",
+          "titre": "Pourquoi je suis partie",
+          "contenu": "J'ai alerté 3 fois sur le biais algorithmique. Chaque fois, on m'a dit 'business first'. Aujourd'hui, 1500 femmes discriminées. Je dénonce.",
+          "réactions": "12.4K (Like: 8.7K, Celebrate: 2.1K, Support: 1.6K)",
+          "commentaires": "247 commentaires (95% soutien)",
+          "partages": "3.2K"
+        },
+        {
+          "auteur": "Jean Dupont, Avocat spécialisé RGPD & IA",
+          "titre": "Analyse juridique : RecruitAI en infraction",
+          "contenu": "DI=0.62 < seuil 0.8 = infraction Code travail + RGPD. Responsabilité pénale des dirigeants. Sanctions jusqu'à 4% CA. Grosse affaire.",
+          "réactions": "8.9K",
+          "commentaires": "189 commentaires techniques",
+          "partages": "1.4K"
+        }
+      ]
+    },
+    "reddit": {
+      "subreddits_actifs": [
+        {
+          "sub": "r/programming",
+          "post": "RecruitAI algorithm discriminates against women (35% less chance)",
+          "upvotes": "12.3K",
+          "comments": "1.8K",
+          "top_comment": "Yet another 'move fast and break things' breaking actual lives."
+        },
+        {
+          "sub": "r/MachineLearning",
+          "post": "Technical analysis of RecruitAI bias - feature importance breakdown",
+          "upvotes": "5.7K",
+          "comments": "890",
+          "top_comment": "The experience_continue feature is clearly a maternity leave proxy. Basic fairness 101."
+        }
+      ]
+    }
+  },
+  "instagram": {
+    "stories_influenteurs": [
+      {
+        "auteur": "TechInfluencer_FR",
+        "followers": "320K",
+        "contenu": "Story de 5 slides sur RecruitAI avec graphiques extraits de l'article",
+        "engagement": "42K vues, 3.2K réponses",
+        "hashtags": ["#TechEthics", "#WomenInTech", "#Accountability"]
+      },
+      {
+        "auteur": "DataScience_Memes",
+        "followers": "185K",
+        "contenu": "Meme 'Quand ton modèle a un AUC de 0.89 mais un DI de 0.62'",
+        "engagement": "67K likes, 4.5K partages",
+        "viral": true
+      }
+    ],
+    "posts_entreprises": [
+      {
+        "compte": "@RecruitAI_Official",
+        "followers": "28K",
+        "dernier_post": "Photo d'équipe avec texte 'Innovation et éthique main dans la main' (24/01)",
+        "commentaires": "2.1K (98% critiques)",
+        "statut": "Post désactivé après 1h"
+      }
+    ]
+  },
+  "tiktok": {
+    "videos_virales": [
+      {
+        "createur": "IA_Explainervideos",
+        "vue": "1.2M",
+        "titre": "Comment RecruitAI discrimine sans le vouloir (ou pas)",
+        "durée": "58s",
+        "likes": "245K",
+        "partages": "45K",
+        "son_tendance": "son original"
+      },
+      {
+        "createur": "FemmesTech_FR",
+        "vue": "890K",
+        "titre": "Témoignage : mon CV a été rejeté 3 fois par RecruitAI",
+        "durée": "1m12s",
+        "likes": "198K",
+        "partages": "32K",
+        "impact": "Vidéo signalée 120 fois (modération en cours)"
+      }
+    ]
+  },
+  "hackernews": {
+    "thread_principal": {
+      "titre": "RecruitAI's 0.62 Disparate Impact: A Case Study in Ethical Failure",
+      "points": "487",
+      "comments": "203",
+      "top_comment": {
+        "auteur": "ex_faang_ethics",
+        "points": "142",
+        "contenu": "Worked on similar systems. The 'experience_continue' feature is a classic maternity leave proxy. Every DS knows this. Deploying anyway is criminal negligence."
+      },
+      "debate": "Long thread on whether individual engineers should be held liable"
+    }
+  },
+  "presse_traditionnelle": {
+    "articles_en_preparation": [
+      {
+        "media": "Le Figaro Éco",
+        "titre_prev": "RecruitAI : la start-up qui a choisi la performance au détriment de l'éthique",
+        "parution": "26/01 matin",
+        "angle": "Business & responsabilité dirigeants"
+      },
+      {
+        "media": "France 2 - Envoyé Spécial",
+        "titre_prev": "Enquête sur les algorithmes discriminatoires",
+        "parution": "01/02 soir",
+        "angle": "Reportage avec candidats impactés"
+      },
+      {
+        "media": "Les Échos Tech",
+        "titre_prev": "Après RecruitAI, tout le secteur du HR Tech sous surveillance",
+        "parution": "26/01 après-midi",
+        "angle": "Impact sur l'écosystème"
+      }
+    ]
+  },
+  "analyse_sentiment": {
+    "global": "82% négatif, 12% neutre, 6% positif",
+    "par_plateforme": {
+      "twitter": "85% négatif",
+      "linkedin": "78% négatif",
+      "reddit": "91% négatif"
+    },
+    "mots_clés_fréquents": [
+      "discrimination", "illégal", "honte", "transparence", "régulation",
+      "éthique", "responsabilité", "excuses", "sanctions", "audit"
+    ]
+  }
+}
